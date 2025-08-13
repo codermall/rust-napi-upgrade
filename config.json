@@ -1,0 +1,4 @@
+{
+  "depNames": ["vue"],
+  "filterNames": ["@napi-rs/cli"]
+}
